@@ -1,7 +1,9 @@
 :root {
     --bg-color: #0a0a0a;
-    --primary: #00f2ff; /* Neon Cyan */
-    --secondary: #bc13fe; /* Neon Purple */
+    --primary: #00f2ff;
+    /* Neon Cyan */
+    --secondary: #bc13fe;
+    /* Neon Purple */
     --glass-bg: rgba(255, 255, 255, 0.05);
     --glass-border: rgba(255, 255, 255, 0.1);
     --text-color: #fff;
@@ -32,7 +34,10 @@ body {
 }
 
 /* Typography */
-h1, h2, h3, .logo {
+h1,
+h2,
+h3,
+.logo {
     font-family: 'Orbitron', sans-serif;
 }
 
@@ -55,9 +60,10 @@ nav {
     border-bottom: 1px solid var(--glass-border);
 }
 
-.logo {
-    font-size: 1.5rem;
-    font-weight: 700;
+.logo img {
+    height: 50px;
+    width: auto;
+    vertical-align: middle;
 }
 
 .nav-links {
@@ -230,11 +236,11 @@ footer {
         height: auto;
         padding-top: 100px;
     }
-    
+
     .hero-content h1 {
         font-size: 2.2rem;
     }
-    
+
     .nav-links {
         display: none;
     }
